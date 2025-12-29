@@ -1,0 +1,11 @@
+services:
+  logcord:
+    image: tinylab723/logcord:latest
+    container_name: logcord
+    restart: unless-stopped
+    ports:
+      - "5514:5514/udp"
+    environment:
+      - DISCORD_BOT_TOKEN= "YOUR_DISCORD_BOT_TOKEN"
+    volumes:
+      - ./logcord.yaml:/app/logcord.yaml
